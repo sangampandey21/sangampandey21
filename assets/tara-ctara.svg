@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 172" role="img" aria-labelledby="title">
+<title id="title">Illustrative e-commerce storefront concept</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2a1839"/><stop offset="1" stop-color="#482d5b"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#d3a5f4" stop-opacity=".24"/><stop offset="1" stop-color="#d3a5f4" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0 H0 V24" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="1"/></pattern>
+</defs>
+<style>
+.float{animation:float 4s ease-in-out infinite}
+.pulse{animation:pulse 3.5s ease-in-out infinite}
+.trace{stroke-dasharray:5 8;animation:move 7s linear infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes move{to{stroke-dashoffset:-130}}
+@media(prefers-reduced-motion:reduce){.float,.pulse,.trace{animation:none}}
+</style>
+<rect x="1" y="1" width="478" height="170" rx="15" fill="url(#bg)" stroke="#d3a5f4" stroke-opacity=".4"/>
+<rect x="2" y="2" width="476" height="168" rx="14" fill="url(#grid)"/>
+<ellipse cx="320" cy="94" rx="185" ry="115" fill="url(#glow)"/>
+<path class="trace" d="M17 132H72L91 111H146 M330 41H385L407 63H462" fill="none" stroke="#d3a5f4" stroke-opacity=".65"/>
+<g class="float"><rect x="115" y="29" width="250" height="113" rx="12" fill="#1e1632" stroke="#c19bf8" stroke-opacity=".8"/>
+<path d="M115 47H365" stroke="#c19bf8" stroke-opacity=".36"/>
+<circle cx="126" cy="38" r="2.5" fill="#eeb8df"/><circle cx="135" cy="38" r="2.5" fill="#c19bf8"/><circle cx="144" cy="38" r="2.5" fill="#b5e5ed"/>
+<rect x="127" y="56" width="225" height="29" rx="5" fill="#a77abb" fill-opacity=".5"/>
+<path d="M136 64H195 M136 72H174" stroke="#f0dfff" stroke-width="3.5" stroke-linecap="round"/>
+<g fill="#59366a"><rect x="127" y="94" width="68" height="36" rx="5"/><rect x="206" y="94" width="68" height="36" rx="5"/><rect x="285" y="94" width="68" height="36" rx="5"/></g>
+<g fill="none" stroke="#e8c4f7" stroke-width="1.7"><path d="M149 105h24l-2 15h-20z M156 105v-3a5 5 0 0 1 10 0v3"/><circle cx="240" cy="111" r="9"/><path d="M308 109l11-7 11 7-11 11z"/></g>
+<g transform="translate(340 102)"><rect width="48" height="48" rx="13" fill="#422859" stroke="#d7afec"/><path d="M12 17h24l-3 22H15Z M19 18v-6a5 5 0 0 1 10 0v6" stroke="#fff0ff" stroke-width="2.1" stroke-linejoin="round" fill="none"/></g></g>
+<circle class="pulse" cx="87" cy="42" r="4" fill="#d3a5f4"/><circle class="pulse" cx="415" cy="125" r="3" fill="#d3a5f4"/>
+</svg>

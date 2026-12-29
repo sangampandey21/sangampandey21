@@ -1,11 +1,7 @@
 <!-- Profile README for github.com/sangampandey21 -->
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:7C3AED,100:C4B5FD&height=150&section=header" width="100%" alt="Purple gradient header"/>
-
-  <h1>Hi, I'm Sangam Kumari 👋</h1>
-
-  <p><strong>B.Tech IT · Class of 2027 · Full Stack Development + AI</strong></p>
+  <img src="./assets/profile-hero.svg" width="100%" alt="Sangam Kumari — B.Tech IT, Class of 2027. Full Stack Development and AI."/>
 
   <a href="https://github.com/sangampandey21">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1100&color=A78BFA&center=true&vCenter=true&width=650&lines=Aspiring+Full+Stack+Developer;Frontend+Engineering+%26+Data+Analytics;Building+toward+AI+Integration;Always+Learning.+Always+Building." alt="Aspiring full stack developer, frontend engineering and data analytics, exploring AI integration"/>
@@ -37,6 +33,8 @@
 
 ### 🛒 Tara Ctara — E-Commerce
 
+<a href="https://github.com/sangampandey21/Tara-Ctara-E-Commerce-Website"><img src="./assets/tara-ctara.svg" width="100%" alt="Animated e-commerce storefront illustration"/></a>
+
 A responsive storefront featuring **8 products across 3 categories**.
 
 - Dynamic search, category filtering and price sorting.
@@ -52,6 +50,8 @@ A responsive storefront featuring **8 products across 3 categories**.
 <td valign="top" width="50%">
 
 ### 💰 Smart Expense Tracker
+
+<a href="https://github.com/sangampandey21/smart-expense-tracker"><img src="./assets/expense-tracker.svg" width="100%" alt="Animated finance dashboard illustration"/></a>
 
 A desktop finance application built with **MVC architecture**.
 
@@ -70,6 +70,8 @@ A desktop finance application built with **MVC architecture**.
 
 ### 🏥 Sanjeevani Hospital
 
+<a href="https://github.com/sangampandey21/Sanjeevani-Hospital"><img src="./assets/sanjeevani.svg" width="55%" alt="Animated healthcare website illustration"/></a>
+
 A responsive **three-page healthcare website** developed during a 45-day Full Stack Development internship. Features healthcare services, doctor information, patient testimonials and contact sections.
 
 **Stack:** HTML5 · CSS3 · JavaScript · Flexbox · CSS Grid · Media Queries
@@ -86,12 +88,12 @@ Developed through coursework, hands-on projects and development practice.
 
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=js,py,java" height="32" alt="JavaScript, Python, Java"/> &nbsp; SQL |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" height="32" alt="HTML5, CSS3, React and Tailwind CSS"/> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" height="32" alt="Node.js and Express.js"/> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,mongodb" height="32" alt="MySQL and MongoDB"/> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=js,py,java" height="38" alt="JavaScript, Python, Java"/> &nbsp; SQL |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" height="38" alt="HTML5, CSS3, React and Tailwind CSS"/> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" height="38" alt="Node.js and Express.js"/> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,mongodb" height="38" alt="MySQL and MongoDB"/> |
 | **Data & Analytics** | Pandas · NumPy · Matplotlib · Plotly |
-| **Developer Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,vite" height="32" alt="Git, GitHub, VS Code and Vite"/> |
+| **Developer Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,vite" height="38" alt="Git, GitHub, VS Code and Vite"/> |
 
 ## Learning roadmap
 
