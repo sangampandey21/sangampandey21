@@ -124,9 +124,10 @@ Educational civic-tech frontend prototype.
 
 **Stack:** HTML5 · CSS3 · JavaScript
 
-**Availability:** Static demo · no emergency-service backend
+**Availability:** GitHub Pages demo · no emergency-service backend
 
 <a href="https://github.com/sangampandey21/CiviliansAwareness"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="🛡️ Civilians Awareness source code"/></a>
+<a href="https://sangampandey21.github.io/CiviliansAwareness/"><img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Civilians Awareness live demo"/></a>
 
 </td>
 <td valign="top" width="50%">
