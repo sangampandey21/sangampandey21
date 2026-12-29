@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 330" role="img" aria-labelledby="title desc">
-  <title id="title">Sangam Kumari — Full Stack Development and AI</title>
+  <title id="title">Sangam Kumari — Web Development and Full Stack Engineering</title>
   <desc id="desc">Animated purple galaxy-inspired personal banner with a developer monogram and orbiting lights.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#100b21"/><stop offset=".58" stop-color="#21143d"/><stop offset="1" stop-color="#100e26"/></linearGradient>
@@ -49,14 +49,14 @@
       <circle cx="72" cy="61" r="3.8" fill="#6ee7b7"/>
       <text x="84" y="66" fill="#d7cbf6" font-size="13" font-weight="600" letter-spacing=".9">B.TECH IT · CLASS OF 2027</text>
       <text x="54" y="142" font-size="53" font-weight="750" letter-spacing="-2.2" fill="url(#name)">Sangam Kumari</text>
-      <text x="57" y="181" font-size="23" font-weight="600" letter-spacing="-.35" fill="#cab5ff">Full Stack Development + AI</text>
-      <text x="57" y="216" font-size="16" fill="#c9c4da">Responsive software. Data-driven thinking. Continuous learning.</text>
+      <text x="57" y="181" font-size="23" font-weight="600" letter-spacing="-.35" fill="#cab5ff">Web &amp; Full Stack Development</text>
+      <text x="57" y="216" font-size="16" fill="#c9c4da">Responsive websites. Reliable software. Continuous learning.</text>
       <rect x="57" y="248" width="119" height="31" rx="7" fill="#2c214a" stroke="#8663cc" stroke-opacity=".7"/>
       <text x="116.5" y="268" font-size="12.5" font-weight="650" fill="#e6d9ff" text-anchor="middle">Frontend</text>
       <rect x="186" y="248" width="110" height="31" rx="7" fill="#1d3540" stroke="#62b5ba" stroke-opacity=".52"/>
       <text x="241" y="268" font-size="12.5" font-weight="650" fill="#c0f5e5" text-anchor="middle">Full Stack</text>
       <rect x="306" y="248" width="125" height="31" rx="7" fill="#2c214a" stroke="#8663cc" stroke-opacity=".7"/>
-      <text x="368.5" y="268" font-size="12.5" font-weight="650" fill="#e6d9ff" text-anchor="middle">AI Integration</text>
+      <text x="368.5" y="268" font-size="12.5" font-weight="650" fill="#e6d9ff" text-anchor="middle">Web Design</text>
     </g>
 
     <g transform="translate(925 164)">
@@ -85,7 +85,7 @@
       <rect x="761" y="69" width="96" height="33" rx="9" fill="#1a1530" stroke="#6b58a6"/>
       <text x="809" y="90" text-anchor="middle" fill="#d1b7ff">&lt;/&gt; WEB</text>
       <rect x="1000" y="226" width="104" height="33" rx="9" fill="#142a35" stroke="#4c9694"/>
-      <text x="1052" y="247" text-anchor="middle" fill="#a5f3dc">AI + DATA</text>
+      <text x="1052" y="247" text-anchor="middle" fill="#a5f3dc">HTML + CSS</text>
     </g>
   </g>
   <rect x="1" y="1" width="1158" height="328" rx="28" fill="none" stroke="url(#border)" stroke-opacity=".75" stroke-width="1.5"/>
