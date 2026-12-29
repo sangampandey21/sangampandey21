@@ -1,13 +1,13 @@
 <!-- Profile README for github.com/sangampandey21 -->
 <div align="center">
 
-  <img src="./assets/profile-hero.svg" width="100%" alt="Sangam Kumari — B.Tech IT, Class of 2027. Full Stack Development and AI."/>
+  <img src="./assets/profile-hero.svg" width="100%" alt="Sangam Kumari — B.Tech IT, Class of 2027. Web Development and Full Stack Engineering."/>
 
   <a href="https://github.com/sangampandey21">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1100&color=A78BFA&center=true&vCenter=true&width=650&lines=Aspiring+Full+Stack+Developer;Frontend+Engineering+%26+Data+Analytics;Building+toward+AI+Integration;Always+Learning.+Always+Building." alt="Aspiring full stack developer, frontend engineering and data analytics, exploring AI integration"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1100&color=A78BFA&center=true&vCenter=true&width=650&lines=Aspiring+Web+Developer;Responsive+Frontend+Development;Full+Stack+Engineering;Always+Learning.+Always+Building." alt="Aspiring web developer, responsive frontend development and full stack engineering"/>
   </a>
 
-  <p>Building practical, responsive applications with a focus on clean interfaces, reliable software, and intelligent features.</p>
+  <p>Building responsive web applications, e-commerce experiences and database-backed software with a focus on clean interfaces.</p>
 
   <a href="mailto:sangampandey280@gmail.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Sangam"/></a>
   <a href="https://orcid.org/0009-0005-5225-7267"><img src="https://img.shields.io/badge/Research_Profile-0F766E?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID research profile"/></a>
@@ -20,10 +20,10 @@
 ## About me
 
 - 🎓 Final-year **Information Technology** undergraduate at Arya Institute of Engineering & Technology, Jaipur (2027 batch).
-- 💻 Aspiring full stack developer with hands-on experience in responsive websites, desktop applications, databases and data analytics.
-- 🧠 Career focus: full stack engineering, AI integration and software development.
-- 🌱 Strengthening data structures and algorithms, modern backend development and applied AI.
-- 🤝 Open to entry-level software engineering opportunities, internships and collaborative projects.
+- 💻 Aspiring web developer with hands-on experience in responsive websites, e-commerce, desktop applications and databases.
+- 🧠 Career focus: web application development, frontend engineering and full stack development.
+- 🌱 Strengthening data structures and algorithms, modern backend development and web performance skills.
+- 🤝 Open to entry-level web development, frontend and full stack opportunities.
 
 ## Featured projects
 
@@ -53,6 +53,26 @@ A responsive storefront featuring **8 demo products across 3 categories**.
 </td>
 <td valign="top" width="50%">
 
+### 🏥 Sanjeevani Hospital
+
+<a href="https://github.com/sangampandey21/Sanjeevani-Hospital"><img src="./assets/sanjeevani.svg" width="100%" alt="sanjeevani animated illustration"/></a>
+
+Three-page healthcare website developed during a **45-day Full Stack Development internship**.
+
+- Services, doctor profiles, gallery and testimonials.
+- Responsive layout, FAQ accordion and demo contact form.
+
+**Stack:** HTML5 · CSS3 · JavaScript
+
+**Availability:** Static frontend · run locally
+
+<a href="https://github.com/sangampandey21/Sanjeevani-Hospital"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="🏥 Sanjeevani Hospital source code"/></a>
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
 ### 💰 Smart Expense Tracker
 
 <a href="https://github.com/sangampandey21/smart-expense-tracker"><img src="./assets/expense-tracker.svg" width="100%" alt="Animated finance dashboard illustration"/></a>
@@ -68,26 +88,6 @@ A desktop finance application built with **MVC architecture**.
 **Availability:** Desktop source · MySQL setup required
 
 <a href="https://github.com/sangampandey21/smart-expense-tracker"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Smart Expense Tracker source code"/></a>
-
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
-
-### 🏥 Sanjeevani Hospital
-
-<a href="https://github.com/sangampandey21/Sanjeevani-Hospital"><img src="./assets/sanjeevani.svg" width="100%" alt="sanjeevani animated illustration"/></a>
-
-Three-page healthcare website developed during a **45-day Full Stack Development internship**.
-
-- Services, doctor profiles, gallery and testimonials.
-- Responsive layout, FAQ accordion and demo contact form.
-
-**Stack:** HTML5 · CSS3 · JavaScript
-
-**Availability:** Static frontend · run locally
-
-<a href="https://github.com/sangampandey21/Sanjeevani-Hospital"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="🏥 Sanjeevani Hospital source code"/></a>
 
 </td>
 <td valign="top" width="50%">
@@ -176,13 +176,15 @@ Developed through coursework, hands-on projects and development practice.
 
 ## Learning roadmap
 
-I'm expanding my skills toward production-ready full stack and AI development. These are learning goals, not claims of professional experience.
+I'm expanding my skills toward production-ready web and full stack development, while continuing to explore applied AI. These are learning goals, not claims of professional experience.
 
-| Full Stack | Applied AI | Deployment |
+| Web & Full Stack | Applied AI | Deployment |
 | :--- | :--- | :--- |
-| TypeScript | FastAPI | Docker |
-| Next.js | LLM API integration | CI/CD |
-| REST API design | Prompt engineering and RAG | Cloud deployment |
+| Adobe Experience Manager (AEM) fundamentals | FastAPI | Docker |
+| Web performance and standards | Scikit-learn | CI/CD |
+| TypeScript | Prompt engineering | Deployment practice |
+| Next.js | LLM API integration | Cloud fundamentals |
+| REST API design | RAG | Cloud deployment |
 | JWT authentication | Vector databases | PostgreSQL |
 
 **Planned project:** an AI-powered upgrade to Smart Expense Tracker, with expense categorization, natural-language spending queries and a database-backed web dashboard.
@@ -193,7 +195,7 @@ I'm expanding my skills toward production-ready full stack and AI development. T
 | :--- | :--- | :--- |
 | Full Stack Developer Intern | Alram Business Solution | May – July 2026 |
 | UI/UX Graphics Designer Intern | KainSkep Technologies | June – July 2025 |
-| Technology Virtual Simulation | Deloitte Australia | June 2025 |
+| Technology Virtual Job Simulation | Deloitte Australia (Forage) | June 2025 |
 
 ## Research, achievements & credentials
 
