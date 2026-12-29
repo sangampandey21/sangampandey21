@@ -1,272 +1,134 @@
+<!-- Profile README for github.com/sangampandey21 -->
 <div align="center">
 
-# 👋 Hey, I'm Sangam Pandey
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:7C3AED,100:C4B5FD&height=150&section=header" width="100%" alt="Purple gradient header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3500&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;React+%7C+Node.js+%7C+MongoDB;Always+Learning+New+Things" alt="Typing SVG"/>
+  <h1>Hi, I'm Sangam Kumari 👋</h1>
 
-<p>
-  <a href="mailto:sangampandey280@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+  <p><strong>B.Tech IT · Class of 2027 · Full Stack Development + AI</strong></p>
+
   <a href="https://github.com/sangampandey21">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1100&color=A78BFA&center=true&vCenter=true&width=650&lines=Aspiring+Full+Stack+Developer;Frontend+Engineering+%26+Data+Analytics;Building+toward+AI+Integration;Always+Learning.+Always+Building." alt="Aspiring full stack developer, frontend engineering and data analytics, exploring AI integration"/>
   </a>
-  <a href="https://instagram.com/blue_birdieeee">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-</p>
 
-<img src="https://komarev.com/ghpvc/?username=sangampandey21&label=Profile+Views&style=for-the-badge&color=0e75b6"/>
+  <p>Building practical, responsive applications with a focus on clean interfaces, reliable software, and intelligent features.</p>
+
+  <a href="mailto:sangampandey280@gmail.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Sangam"/></a>
+  <a href="https://orcid.org/0009-0005-5225-7267"><img src="https://img.shields.io/badge/Research_Profile-0F766E?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID research profile"/></a>
+  <a href="https://github.com/sangampandey21?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/></a>
 
 </div>
 
 ---
 
-## 💫 About Me
+## About me
 
-<img align="right" alt="Coding" width="330" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+- 🎓 Final-year **Information Technology** undergraduate at Arya Institute of Engineering & Technology, Jaipur (2027 batch).
+- 💻 Aspiring full stack developer with hands-on experience in responsive websites, desktop applications, databases and data analytics.
+- 🧠 Career focus: full stack engineering, AI integration and software development.
+- 🌱 Strengthening data structures and algorithms, modern backend development and applied AI.
+- 🤝 Open to entry-level software engineering opportunities, internships and collaborative projects.
 
-🎓 Final Year B.Tech (IT)
-
-💻 Full Stack Developer
-
-🚀 MERN Stack Enthusiast
-
-🌱 Learning TypeScript, Next.js & System Design
-
-⚡ Passionate about building real-world applications
-
-🤝 Open Source & Collaboration
-
-
-# 💼 Developer Card
-
-<div align="center">
+## Featured projects
 
 <table>
 <tr>
-<td width="55%">
-  
-## ⚡ Quick Facts
+<td valign="top" width="50%">
 
-```text
-💼 Role        : Full Stack Developer
-🎯 Goal        : Software Engineer
-🌱 Learning    : Next.js • TypeScript • System Design
-💬 Ask Me      : React • Node.js • MongoDB
-⚡ Fun Fact    : I love building beautiful user interfaces.
-```
+### 🛒 Tara Ctara — E-Commerce
 
-💬 Ask me about
-React
-Node
-MongoDB
+A responsive storefront featuring **8 products across 3 categories**.
+
+- Dynamic search, category filtering and price sorting.
+- Shopping cart and persistent wishlist with localStorage.
+- Mobile-friendly layout and intuitive product navigation.
+
+**Stack:** HTML5 · CSS3 · JavaScript
+
+<a href="https://github.com/sangampandey21/Tara-Ctara-E-Commerce-Website"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Tara Ctara source code"/></a>
+<a href="https://sangampandey21.github.io/Tara-Ctara-E-Commerce-Website/"><img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Tara Ctara live demo"/></a>
 
 </td>
-
-<td width="45%" align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=sangampandey21&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" width="100%"/>
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-# 🛠 Tech Arsenal
-
-<div align="center">
-
-### 💻 Languages
-
-<img src="https://skillicons.dev/icons?i=cpp,c,java,python,js,ts" />
-
-<br><br>
-
-### 🎨 Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,nextjs" />
-
-<br><br>
-
-### ⚙ Backend
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
-
-<br><br>
-
-### 🧰 Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm" />
-
-</div> 
----
-
-# 🚀 Featured Projects
-
-<div align="center">
-
-<table>
-<tr>
-
-<td width="50%">
-
-### 🛒 E-Commerce Website
-
-🛒 E-Commerce Platform
-
-🛍 Authentication
-
-💳 Payments
-
-📦 Orders
-
-📱 Responsive
-
-⚡ React | Node | MongoDB
-
-
-**Tech Stack**
-
-`React` `Node.js` `Express.js` `MongoDB`
-
-<a href="https://github.com/sangampandey21/REPOSITORY_NAME">
-<img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%">
+<td valign="top" width="50%">
 
 ### 💰 Smart Expense Tracker
 
-Track daily expenses with charts, analytics, and secure user authentication.
+A desktop finance application built with **MVC architecture**.
 
-**Tech Stack**
+- Income and expense management using CRUD workflows.
+- Real-time balance tracking.
+- Reports exported as PDF, Excel, CSV and TXT.
 
-`React` `Node.js` `MongoDB`
+**Stack:** Java · Swing · MySQL
 
-<a href="https://github.com/sangampandey21/smart-expense-tracker">
-<img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/sangampandey21/smart-expense-tracker"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Smart Expense Tracker source code"/></a>
 
 </td>
-
 </tr>
-
 <tr>
+<td valign="top" colspan="2">
 
-<td width="50%">
+### 🏥 Sanjeevani Hospital
 
-### 🏥 Hospital Management System
+A responsive **three-page healthcare website** developed during a 45-day Full Stack Development internship. Features healthcare services, doctor information, patient testimonials and contact sections.
 
-A desktop application for managing patients, appointments, and hospital records.
+**Stack:** HTML5 · CSS3 · JavaScript · Flexbox · CSS Grid · Media Queries
 
-**Tech Stack**
-
-`Javascript` `MySQL`
-
-<a href="https://github.com/sangampandey21/Sanjeevani-Hospital">
-<img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/sangampandey21/Sanjeevani-Hospital"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Sanjeevani Hospital source code"/></a>
 
 </td>
-
-<td width="50%">
-
-### 🌐 Portfolio Website
-
-Personal developer portfolio showcasing projects, skills, and achievements.
-
-**Tech Stack**
-
-`React` `Tailwind CSS`
-
-<a href="https://github.com/sangampandey21/REPOSITORY_NAME">
-<img src="https://img.shields.io/badge/View%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-
-</table>
-
-</div>
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<table>
-<tr>
-
-<td>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sangampandey21&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
-
-</td>
-
-<td>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sangampandey21&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</td>
-
 </tr>
 </table>
 
-<br>
+## Technical toolkit
 
-<img src="https://streak-stats.demolab.com?user=sangampandey21&theme=tokyonight&hide_border=true" width="80%"/>
+Developed through coursework, hands-on projects and development practice.
 
-<br><br>
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=js,py,java" height="32" alt="JavaScript, Python, Java"/> &nbsp; SQL |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" height="32" alt="HTML5, CSS3, React and Tailwind CSS"/> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" height="32" alt="Node.js and Express.js"/> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,mongodb" height="32" alt="MySQL and MongoDB"/> |
+| **Data & Analytics** | Pandas · NumPy · Matplotlib · Plotly |
+| **Developer Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,vite" height="32" alt="Git, GitHub, VS Code and Vite"/> |
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sangampandey21&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+## Learning roadmap
 
-</div>
----
+I'm expanding my skills toward production-ready full stack and AI development. These are learning goals, not claims of professional experience.
 
----
+| Full Stack | Applied AI | Deployment |
+| :--- | :--- | :--- |
+| TypeScript | FastAPI | Docker |
+| Next.js | LLM API integration | CI/CD |
+| REST API design | Prompt engineering and RAG | Cloud deployment |
+| JWT authentication | Vector databases | PostgreSQL |
 
-# 🌐 Let's Connect
+**Planned project:** an AI-powered upgrade to Smart Expense Tracker, with expense categorization, natural-language spending queries and a database-backed web dashboard.
+
+## Experience
+
+| Role | Organization | Period |
+| :--- | :--- | :--- |
+| Full Stack Developer Intern | Alram Business Solution | May – July 2026 |
+| UI/UX Graphics Designer Intern | KainSkep Technologies | June – July 2025 |
+| Technology Virtual Simulation | Deloitte Australia | June 2025 |
+
+## Research, achievements & credentials
+
+- **Research paper:** “Smart Expenses Tracker: Manage Expense Smartly” — ICTIS 2026, Thailand.
+- **Runner-up:** Myntra HackerRamp — WeForShe.
+- **National Project Expo:** JECRC.
+- **Smart India Hackathon:** Participant, 2026.
+- **Certifications:** Oracle Certified Foundations Associate, Cisco Python Essentials, HackerRank Software Engineer Intern.
+
+## GitHub activity
 
 <div align="center">
 
-<a href="mailto:sangampandey280@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/sangam-pandey-0658a42a8">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/sangampandey21">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://instagram.com/blue_birdieeee">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="https://x.com/sangampandey21">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
-
-<a href="https://stackoverflow.com/users/26292129">
-<img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white"/>
-</a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sangampandey21&theme=tokyo-night&hide_border=true&area=true" width="98%" alt="GitHub contribution activity graph"/>
 
 </div>
-
----
 
 # 🐍 Contribution Snake
 
@@ -280,12 +142,10 @@ Personal developer portfolio showcasing projects, skills, and achievements.
 
 <div align="center">
 
-### 💙 Thanks for visiting my profile!
+**Let's connect and build something meaningful.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
+[Email me](mailto:sangampandey280@gmail.com) · [Research profile](https://orcid.org/0009-0005-5225-7267) · [Explore my repositories](https://github.com/sangampandey21?tab=repositories)
 
-⭐ **If you like my work, consider starring my repositories.**
-
-🚀 **Always learning. Always building.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:7C3AED,100:C4B5FD&height=100&section=footer" width="100%" alt="Purple gradient footer"/>
 
 </div>
