@@ -27,6 +27,8 @@
 
 ## Featured projects
 
+Six application projects, with source code and setup details. The websites are frontend demonstrations; TaskManager has a locally runnable backend.
+
 <table>
 <tr>
 <td valign="top" width="50%">
@@ -35,13 +37,15 @@
 
 <a href="https://github.com/sangampandey21/Tara-Ctara-E-Commerce-Website"><img src="./assets/tara-ctara.svg" width="100%" alt="Animated e-commerce storefront illustration"/></a>
 
-A responsive storefront featuring **8 products across 3 categories**.
+A responsive storefront featuring **8 demo products across 3 categories**.
 
 - Dynamic search, category filtering and price sorting.
 - Shopping cart and persistent wishlist with localStorage.
 - Mobile-friendly layout and intuitive product navigation.
 
 **Stack:** HTML5 · CSS3 · JavaScript
+
+**Availability:** GitHub Pages demo · no real checkout
 
 <a href="https://github.com/sangampandey21/Tara-Ctara-E-Commerce-Website"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Tara Ctara source code"/></a>
 <a href="https://sangampandey21.github.io/Tara-Ctara-E-Commerce-Website/"><img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Tara Ctara live demo"/></a>
@@ -61,26 +65,100 @@ A desktop finance application built with **MVC architecture**.
 
 **Stack:** Java · Swing · MySQL
 
+**Availability:** Desktop source · MySQL setup required
+
 <a href="https://github.com/sangampandey21/smart-expense-tracker"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Smart Expense Tracker source code"/></a>
 
 </td>
 </tr>
 <tr>
-<td valign="top" colspan="2">
+<td valign="top" width="50%">
 
 ### 🏥 Sanjeevani Hospital
 
-<a href="https://github.com/sangampandey21/Sanjeevani-Hospital"><img src="./assets/sanjeevani.svg" width="55%" alt="Animated healthcare website illustration"/></a>
+<a href="https://github.com/sangampandey21/Sanjeevani-Hospital"><img src="./assets/sanjeevani.svg" width="100%" alt="sanjeevani animated illustration"/></a>
 
-A responsive **three-page healthcare website** developed during a 45-day Full Stack Development internship. Features healthcare services, doctor information, patient testimonials and contact sections.
+Three-page healthcare website developed during a **45-day Full Stack Development internship**.
 
-**Stack:** HTML5 · CSS3 · JavaScript · Flexbox · CSS Grid · Media Queries
+- Services, doctor profiles, gallery and testimonials.
+- Responsive layout, FAQ accordion and demo contact form.
 
-<a href="https://github.com/sangampandey21/Sanjeevani-Hospital"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Sanjeevani Hospital source code"/></a>
+**Stack:** HTML5 · CSS3 · JavaScript
+
+**Availability:** Static frontend · run locally
+
+<a href="https://github.com/sangampandey21/Sanjeevani-Hospital"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="🏥 Sanjeevani Hospital source code"/></a>
+
+</td>
+<td valign="top" width="50%">
+
+### ✅ TaskManager
+
+<a href="https://github.com/sangampandey21/TaskManager"><img src="./assets/task-manager.svg" width="100%" alt="task manager animated illustration"/></a>
+
+A full-stack task-management demo with a browser interface and REST API.
+
+- Account registration and login with bcrypt and JWT.
+- Create, edit, complete and delete tasks.
+- Local demo mode; optional MongoDB persistence.
+
+**Stack:** Node.js · Express.js · MongoDB · JavaScript
+
+**Availability:** Local API and UI · setup in repository
+
+<a href="https://github.com/sangampandey21/TaskManager"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="✅ TaskManager source code"/></a>
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+### 🛡️ Civilians Awareness
+
+<a href="https://github.com/sangampandey21/CiviliansAwareness"><img src="./assets/civilians-awareness.svg" width="100%" alt="civilians awareness animated illustration"/></a>
+
+Educational civic-tech frontend prototype.
+
+- Local-only demonstration form and optional browser geolocation.
+- Awareness information; no emergency dispatch or data transmission.
+
+**Stack:** HTML5 · CSS3 · JavaScript
+
+**Availability:** Static demo · no emergency-service backend
+
+<a href="https://github.com/sangampandey21/CiviliansAwareness"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="🛡️ Civilians Awareness source code"/></a>
+
+</td>
+<td valign="top" width="50%">
+
+### 🍽️ Pink Paprikaa
+
+<a href="https://github.com/sangampandey21/Pink_Paprikaa"><img src="./assets/pink-paprikaa.svg" width="100%" alt="pink paprikaa animated illustration"/></a>
+
+Vegetarian café concept with home and menu pages.
+
+- Responsive styling and menu categories.
+- Navigable pages, sample prices and contact information.
+
+**Stack:** HTML5 · CSS3 · JavaScript
+
+**Availability:** Static frontend · run locally
+
+<a href="https://github.com/sangampandey21/Pink_Paprikaa"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="🍽️ Pink Paprikaa source code"/></a>
 
 </td>
 </tr>
 </table>
+
+## Design & coding practice
+
+| Collection | What you'll find |
+| :--- | :--- |
+| 🎨 **[UI/UX — Food Mobile App](https://github.com/sangampandey21/UI-and-UX)** | Editable Figma design project and UI/UX studies. |
+| 🧩 **[DSA & LeetCode](https://github.com/sangampandey21/DSA_Leetcode)** | Individual C++ and Java problem-solving exercises. |
+| 💻 **[Programming Questions](https://github.com/sangampandey21/Programming-Questions)** | C and C++ fundamentals, OOP, arrays, pointers and sorting practice. |
+
+[Browse all public repositories](https://github.com/sangampandey21?tab=repositories)
 
 ## Technical toolkit
 
@@ -88,7 +166,7 @@ Developed through coursework, hands-on projects and development practice.
 
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=js,py,java" height="38" alt="JavaScript, Python, Java"/> &nbsp; SQL |
+| **Languages** | <img src="https://skillicons.dev/icons?i=js,py,java" height="38" alt="JavaScript, Python, Java"/> &nbsp; SQL · C/C++ |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" height="38" alt="HTML5, CSS3, React and Tailwind CSS"/> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" height="38" alt="Node.js and Express.js"/> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=mysql,mongodb" height="38" alt="MySQL and MongoDB"/> |
