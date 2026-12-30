@@ -17,6 +17,8 @@
 
 ---
 
+**[Try SmartSpend in your browser](https://smartspend-v3-preview.outeranole1024.chatgpt.site/)** · [Ask about sample expenses](https://smartspend-v3-preview.outeranole1024.chatgpt.site/#assistant) · [Source code](https://github.com/sangampandey21/smart-expense-tracker)
+
 ## About me
 
 - 🎓 Final-year **Information Technology** undergraduate at Arya Institute of Engineering & Technology, Jaipur (2027 batch).
@@ -27,28 +29,25 @@
 
 ## Featured projects
 
-Six application projects, with source code and setup details. The websites are frontend demonstrations; TaskManager has a locally runnable backend.
+SmartSpend and Tara Ctara have live demos. SmartSpend and TaskManager also include locally runnable backends.
 
 <table>
 <tr>
 <td valign="top" width="50%">
 
-### 🛒 Tara Ctara — E-Commerce
+### SmartSpend · Smart Expense Tracker
 
-<a href="https://github.com/sangampandey21/Tara-Ctara-E-Commerce-Website"><img src="./assets/tara-ctara.svg" width="100%" alt="Animated e-commerce storefront illustration"/></a>
+<a href="https://smartspend-v3-preview.outeranole1024.chatgpt.site/"><img src="https://raw.githubusercontent.com/sangampandey21/smart-expense-tracker/main/docs/overview.jpg" width="100%" alt="SmartSpend dashboard with sample data"/></a>
 
-A responsive storefront featuring **8 demo products across 3 categories**.
+I built a web companion to my Java desktop tracker so visitors can explore a budget without installing a database.
 
-- Dynamic search, category filtering and price sorting.
-- Shopping cart and persistent wishlist with localStorage.
-- Mobile-friendly layout and intuitive product navigation.
+- Ask spending questions and check forecasts against transaction history.
+- Review category suggestions, unusual expenses and possible duplicates.
+- Run the SQLite account server and optional receipt OCR locally.
 
-**Stack:** HTML5 · CSS3 · JavaScript
+**JavaScript · Node.js · SQLite · Java · MySQL**
 
-**Availability:** GitHub Pages demo · no real checkout
-
-<a href="https://github.com/sangampandey21/Tara-Ctara-E-Commerce-Website"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Tara Ctara source code"/></a>
-<a href="https://sangampandey21.github.io/Tara-Ctara-E-Commerce-Website/"><img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Tara Ctara live demo"/></a>
+[Live demo](https://smartspend-v3-preview.outeranole1024.chatgpt.site/) · [Try Smart AI](https://smartspend-v3-preview.outeranole1024.chatgpt.site/#assistant) · [Source code](https://github.com/sangampandey21/smart-expense-tracker)
 
 </td>
 <td valign="top" width="50%">
@@ -73,21 +72,22 @@ Three-page healthcare website developed during a **45-day Full Stack Development
 <tr>
 <td valign="top" width="50%">
 
-### 💰 Smart Expense Tracker
+### 🛒 Tara Ctara — E-Commerce
 
-<a href="https://github.com/sangampandey21/smart-expense-tracker"><img src="./assets/expense-tracker.svg" width="100%" alt="Animated finance dashboard illustration"/></a>
+<a href="https://github.com/sangampandey21/Tara-Ctara-E-Commerce-Website"><img src="./assets/tara-ctara.svg" width="100%" alt="Animated e-commerce storefront illustration"/></a>
 
-A desktop finance application built with **MVC architecture**.
+A responsive storefront featuring **8 demo products across 3 categories**.
 
-- Income and expense management using CRUD workflows.
-- Real-time balance tracking.
-- Reports exported as PDF, Excel, CSV and TXT.
+- Dynamic search, category filtering and price sorting.
+- Shopping cart and persistent wishlist with localStorage.
+- Mobile-friendly layout and intuitive product navigation.
 
-**Stack:** Java · Swing · MySQL
+**Stack:** HTML5 · CSS3 · JavaScript
 
-**Availability:** Desktop source · MySQL setup required
+**Availability:** GitHub Pages demo · no real checkout
 
-<a href="https://github.com/sangampandey21/smart-expense-tracker"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Smart Expense Tracker source code"/></a>
+<a href="https://github.com/sangampandey21/Tara-Ctara-E-Commerce-Website"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="Tara Ctara source code"/></a>
+<a href="https://sangampandey21.github.io/Tara-Ctara-E-Commerce-Website/"><img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Tara Ctara live demo"/></a>
 
 </td>
 <td valign="top" width="50%">
@@ -187,7 +187,6 @@ I'm expanding my skills toward production-ready web and full stack development, 
 | REST API design | RAG | Cloud deployment |
 | JWT authentication | Vector databases | PostgreSQL |
 
-**Planned project:** an AI-powered upgrade to Smart Expense Tracker, with expense categorization, natural-language spending queries and a database-backed web dashboard.
 
 ## Experience
 
