@@ -21,7 +21,7 @@
 
 ## About me
 
-- 🎓 Final-year **Information Technology** undergraduate at Arya Institute of Engineering & Technology, Jaipur (2027 batch).
+- 🎓 Final-year **Information Technology** undergraduate at Arya College of Engineering & Information Technology, Jaipur (2027 batch).
 - 💻 Aspiring web developer with hands-on experience in responsive websites, e-commerce, desktop applications and databases.
 - 🧠 Career focus: web application development, frontend engineering and full stack development.
 - 🌱 Strengthening data structures and algorithms, modern backend development and web performance skills.
