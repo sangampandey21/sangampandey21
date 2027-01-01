@@ -10,6 +10,7 @@
   <p>Building responsive web applications, e-commerce experiences and database-backed software with a focus on clean interfaces.</p>
 
   <a href="https://sangamverse.vercel.app"><img src="https://img.shields.io/badge/Live_Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Sangam’s live developer portfolio"/></a>
+  <a href="https://www.linkedin.com/in/sangam-kumari-4750a645a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Sangam on LinkedIn"/></a>
   <a href="mailto:sangampandey280@gmail.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Sangam"/></a>
   <a href="https://orcid.org/0009-0005-5225-7267"><img src="https://img.shields.io/badge/Research_Profile-0F766E?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID research profile"/></a>
   <a href="https://github.com/sangampandey21?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/></a>
@@ -231,7 +232,7 @@ I'm expanding my skills toward production-ready web and full stack development, 
 
 **Let's connect and build something meaningful.**
 
-[Email me](mailto:sangampandey280@gmail.com) · [Research profile](https://orcid.org/0009-0005-5225-7267) · [Explore my repositories](https://github.com/sangampandey21?tab=repositories)
+[Email me](mailto:sangampandey280@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sangam-kumari-4750a645a/) · [Research profile](https://orcid.org/0009-0005-5225-7267) · [Explore my repositories](https://github.com/sangampandey21?tab=repositories)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:7C3AED,100:C4B5FD&height=100&section=footer" width="100%" alt="Purple gradient footer"/>
 
