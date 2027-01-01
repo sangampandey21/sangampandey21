@@ -9,7 +9,7 @@
 
   <p>Building responsive web applications, e-commerce experiences and database-backed software with a focus on clean interfaces.</p>
 
-  <a href="https://sangam-kumari-portfolio.outeranole1024.chatgpt.site"><img src="https://img.shields.io/badge/Live_Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Sangam’s live developer portfolio"/></a>
+  <a href="https://sangamverse.vercel.app"><img src="https://img.shields.io/badge/Live_Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Sangam’s live developer portfolio"/></a>
   <a href="mailto:sangampandey280@gmail.com"><img src="https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Sangam"/></a>
   <a href="https://orcid.org/0009-0005-5225-7267"><img src="https://img.shields.io/badge/Research_Profile-0F766E?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID research profile"/></a>
   <a href="https://github.com/sangampandey21?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/></a>
@@ -18,7 +18,7 @@
 
 ---
 
-**[Visit my live developer portfolio](https://sangam-kumari-portfolio.outeranole1024.chatgpt.site)** · [Portfolio source](./portfolio)
+**[Visit my live developer portfolio](https://sangamverse.vercel.app)** · [Portfolio source](./portfolio)
 
 **[Try SmartSpend in your browser](https://smartspend-v3-preview.outeranole1024.chatgpt.site/)** · [Ask about sample expenses](https://smartspend-v3-preview.outeranole1024.chatgpt.site/#assistant) · [Source code](https://github.com/sangampandey21/smart-expense-tracker)
 
