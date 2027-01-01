@@ -4,7 +4,7 @@
   <img src="./assets/profile-hero.svg" width="100%" alt="Sangam Kumari — B.Tech IT, Class of 2027. Web Development and Full Stack Engineering."/>
 
   <a href="https://github.com/sangampandey21">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1100&color=A78BFA&center=true&vCenter=true&width=650&lines=Aspiring+Web+Developer;Responsive+Frontend+Development;Full+Stack+Engineering;Always+Learning.+Always+Building." alt="Aspiring web developer, responsive frontend development and full stack engineering"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1100&color=A78BFA&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Frontend+Development;Full+Stack+Engineering;Exploring+Applied+AI" alt="Aspiring software developer, frontend development, full stack engineering and applied AI"/>
   </a>
 
   <p>Building responsive web applications, e-commerce experiences and database-backed software with a focus on clean interfaces.</p>
@@ -26,13 +26,13 @@
 
 - 🎓 Final-year **Information Technology** undergraduate at Arya College of Engineering & Information Technology, Jaipur (2027 batch).
 - 💻 Aspiring web developer with hands-on experience in responsive websites, e-commerce, desktop applications and databases.
-- 🧠 Career focus: web application development, frontend engineering and full stack development.
+- 🧠 Career focus: software engineering, frontend, full stack development and applied AI.
 - 🌱 Strengthening data structures and algorithms, modern backend development and web performance skills.
-- 🤝 Open to entry-level web development, frontend and full stack opportunities.
+- 🤝 Open to entry-level software development, frontend and full stack opportunities.
 
 ## Featured projects
 
-SmartSpend and Tara Ctara have live demos. SmartSpend and TaskManager also include locally runnable backends.
+Four projects have live demos: SmartSpend, Sanjeevani Hospital, Tara Ctara and SafeIndia. SmartSpend and TaskManager also include locally runnable backends.
 
 <table>
 <tr>
@@ -61,13 +61,14 @@ I built a web companion to my Java desktop tracker so visitors can explore a bud
 
 Three-page healthcare website developed during a **45-day Full Stack Development internship**.
 
-- Services, doctor profiles, gallery and testimonials.
-- Responsive layout, FAQ accordion and demo contact form.
+- Six sample specialties, illustrative clinician profiles and accessible gallery.
+- Responsive navigation, FAQ accordion and validated local-only appointment request preview.
 
 **Stack:** HTML5 · CSS3 · JavaScript
 
-**Availability:** Static frontend · run locally
+**Availability:** Live demo · no real appointment backend
 
+<a href="https://sanjeevani-hospital-demo.outeranole1024.chatgpt.site/"><img src="https://img.shields.io/badge/Live_Demo-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Sanjeevani Hospital live demo"/></a>
 <a href="https://github.com/sangampandey21/Sanjeevani-Hospital"><img src="https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white" alt="🏥 Sanjeevani Hospital source code"/></a>
 
 </td>
@@ -116,16 +117,17 @@ A full-stack task-management demo with a browser interface and REST API.
 <tr>
 <td valign="top" width="50%">
 
-### 🛡️ Civilians Awareness
+### 🛡️ SafeIndia · Civilians Awareness
 
 <a href="https://github.com/sangampandey21/CiviliansAwareness"><img src="./assets/civilians-awareness.svg" width="100%" alt="civilians awareness animated illustration"/></a>
 
-Educational civic-tech frontend prototype.
+Responsive preparedness and civic safety web app, expanded from the original educational project.
 
-- Local-only demonstration form and optional browser geolocation.
-- Awareness information; no emergency dispatch or data transmission.
+- Searchable helpline directory, 14-item checklist, local trusted contacts and household plan.
+- Check-in message composer, optional GPS, exports, quiz, theme preference and PWA caching support.
+- 16 feature groups; no emergency dispatch, automatic message sending or real-time monitoring.
 
-**Stack:** HTML5 · CSS3 · JavaScript
+**Stack:** HTML5 · CSS3 · JavaScript · localStorage · Geolocation API · Service Worker
 
 **Availability:** GitHub Pages demo · no emergency-service backend
 
